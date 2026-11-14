@@ -99,7 +99,7 @@ section=f'''<section class="band" id="partners"><div class="wrap">
   <div class="grid grid-3">
     <a class="card card--link" href="https://www.esa.int/" target="_blank" rel="noopener"><h3>ESA</h3><p>European Space Agency, 13 awarded contracts since 2016.</p><span class="card__more">esa.int →</span></a>
     <a class="card card--link" href="https://www.nmdb.eu/" target="_blank" rel="noopener"><h3>NMDB</h3><p>Real-time neutron monitor network, with Lomnický štít as station LMKS.</p><span class="card__more">nmdb.eu →</span></a>
-    <a class="card card--link" href="https://www.km3net.org/" target="_blank" rel="noopener"><h3>KM3NeT</h3><p>Deep-sea neutrino telescopes in the Mediterranean.</p><span class="card__more">km3net.org →</span></a>
+    <a class="card card--link" href="project-km3net.html"><h3>KM3NeT</h3><p>Deep-sea neutrino telescopes in the Mediterranean.</p><span class="card__more">Our work in KM3NeT →</span></a>
     <a class="card card--link" href="https://stephanik.eu/members" target="_blank" rel="noopener"><h3>STEPHANIK</h3><p>Slovak consortium building a modular satellite platform, with us among its 15 members.</p><span class="card__more">Consortium members →</span></a>
     <div class="card"><h3>SAV OPEN LABS</h3><p>Developing the concept of an open research infrastructure of the Slovak Academy of Sciences for applied research in Slovakia.</p></div>
     <a class="card card--link" href="https://vsvk.sk/en/" target="_blank" rel="noopener"><h3>East Slovak Space Cluster</h3><p>Regional cluster developing the space economy in eastern Slovakia.</p><span class="card__more">vsvk.sk →</span></a>

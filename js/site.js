@@ -161,3 +161,16 @@
   });
   show('kosice',false);
 })();
+
+/* E-mail addresses are assembled in the browser, so the HTML carries no address that
+   simple harvesters can collect. Markup: <a data-u="user">user [at] saske.sk</a>
+   (optional data-d="other.domain"). Without JavaScript the "[at]" form stays visible. */
+(function(){
+  document.querySelectorAll('[data-u]').forEach(function(el){
+    var u=el.getAttribute('data-u'), d=el.getAttribute('data-d')||'saske.sk';
+    var addr=u+'@'+d, shown=u+' [at] '+d;
+    if(el.tagName==='A') el.setAttribute('href','mailto:'+addr);
+    var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT), n;
+    while((n=w.nextNode())){ if(n.nodeValue.indexOf(shown)>-1) n.nodeValue=n.nodeValue.split(shown).join(addr); }
+  });
+})();

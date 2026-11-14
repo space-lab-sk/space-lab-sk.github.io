@@ -34,6 +34,7 @@ deleting it takes the custom domain down.
 | `contact.html` | Addresses, cooperation contacts, travel, social |
 | `mission-juice.html` | Mission detail — ACM for JUICE PEP/JDC |
 | `mission-bepicolombo.html` | Mission detail — PICAM electronics-box structure |
+| `project-km3net.html` | Research detail — KM3NeT neutrino telescopes and our simulation work (linked from Neutrino Science) |
 | `theses.html` · `spacetalk.html` · `summer-school.html` · `media.html` | Detail pages linked from For the Public |
 
 All eleven filenames from the previous version are unchanged, so links already shared
@@ -56,6 +57,19 @@ The site is fully readable with JavaScript off: mission and project disclosure r
 native `<details>`, and filter chips degrade to showing every group. All animation is
 disabled under `prefers-reduced-motion`.
 
+## E-mail addresses (spam protection)
+
+No page contains a complete e-mail address. Write every address as
+
+```html
+<a data-u="mackovjak">mackovjak [at] saske.sk</a>
+```
+
+`js/site.js` turns it into a normal `mailto:` link showing `mackovjak@saske.sk`. The
+domain defaults to `saske.sk`; add `data-d="example.org"` for another domain. Without
+JavaScript the `[at]` form stays visible. An address written as a plain `mailto:` link
+still works but is not protected.
+
 ## Inline editing (for copy review)
 
 The editor is opt-in: it loads only when a page is opened with `?edit=1`
@@ -71,7 +85,7 @@ Keys are derived from each element's position in the document, so no special mar
 needed. Because they are positional, restructuring a page's markup orphans the edits made
 on it — export before a layout change. Navigation labels are deliberately not editable.
 
-To remove the feature, delete `js/edit.js` and its `<script>` tag from the 16 pages.
+To remove the feature, delete `js/edit.js` and its `<script>` tag from the 17 pages.
 
 ## Before launch
 
@@ -84,6 +98,5 @@ To remove the feature, delete `js/edit.js` and its `<script>` tag from the 16 pa
 - The Lomnický štít facility page still lacks stated access terms and two photographs.
 - About has no portrait yet for Samuel Štefánik, Jana Štetiarová, Ján Villim, Lukáš Randuška
   and Lukáš Kostár; their cards show initials.
-- Lukáš Kostár's e-mail on About is the placeholder `name@institution.org`.
 - Photographs are 1800 px JPEGs, ~7 MB in total. Re-exporting as WebP with 800 px
   variants and `srcset` is a worthwhile optimisation.

@@ -8,7 +8,7 @@
 /* ---------- TYPE SCALE BUMP (readability pass) ---------- */
 :root{
   --fs-body:17px; --fs-data:15px; --fs-caption:13.5px;
-  --section-y-tight:80px;
+  --section-y:80px; /* section spacing; 48px on phones, see Vertical rhythm */
   --grey-400:#8A93A8; --navy-500:#2E3450; --navy-600:#2A3047;
   --status-active:#4be38f; --status-active-border:rgba(75,227,143,.4);
   --radius-sm:6px; --radius-pill:999px;
@@ -403,7 +403,7 @@ a.feature:hover .card__more .arr{transform:translateX(3px);display:inline-block;
 .social a:hover img{opacity:1}
 .footer__bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:28px;border-top:1px solid var(--border);font-family:var(--font-mono);font-size:13.5px;color:var(--text-muted)}
 .credit-note{opacity:.72}
-.sec-head{margin-bottom:56px;max-width:720px}
+.sec-head{margin-bottom:44px;max-width:720px}
 .sec-head h2{margin:0 0 16px}
 .eyebrow{margin:0 0 18px}
 @media (max-width:1100px){.footer__top{grid-template-columns:1fr 1fr}}
@@ -519,9 +519,26 @@ body.editing [contenteditable]:focus { outline: 2px solid var(--sky-blue); backg
 .pmap__cons{margin-top:44px}
 .pmap__sub{font-family:var(--font-mono);font-weight:400;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-muted);margin:0 0 18px}
 
-/* Compact hub pages: less vertical space between the hero and the first content */
+/* ---------- Vertical rhythm ----------
+   Sections use --section-y (80px, 48px on phones). The first content under a
+   compact hero, a page sub-navigation or a mission/project hero starts 56px below it. */
+.section-tight{padding-top:56px;padding-bottom:56px}
+.rule{margin-bottom:20px}
 .page-hero--compact{padding:calc(var(--nav-h) + 56px) 0 48px}
-section.sec--tight{padding-top:56px}
+section.sec--tight,.subnav + section,.mhero + section{padding-top:56px}
 .sec--tight .sec-head{margin-bottom:32px}
-/* first section under a page sub-navigation starts closer to it */
-.subnav + section{padding-top:56px}
+.mhero + section .marticle{padding-top:0}
+@media (max-width:640px){
+  :root{--section-y:48px}
+  .section-tight,section.sec--tight,.subnav + section,.mhero + section{padding-top:var(--section-y)}
+  .section-tight{padding-bottom:var(--section-y)}
+}
+/* Home: photo cards in the For the Public section */
+.pcard{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.pcard__img{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--glass-border)}
+.pcard__img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--dur-slow) ease}
+.pcard:hover .pcard__img img{transform:scale(1.03)}
+.pcard__body{padding:24px;display:flex;flex-direction:column;flex:1}
+.pcard__body p{color:var(--text-muted);margin:0}
+.pcard__body .card__more{margin-top:auto;padding-top:18px}
+@media (min-width:641px) and (max-width:1100px){.pcards{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.pcard__body{padding:18px}}
