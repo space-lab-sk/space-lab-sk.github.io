@@ -542,3 +542,12 @@ section.sec--tight,.subnav + section,.mhero + section{padding-top:56px}
 .pcard__body p{color:var(--text-muted);margin:0}
 .pcard__body .card__more{margin-top:auto;padding-top:18px}
 @media (min-width:641px) and (max-width:1100px){.pcards{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.pcard__body{padding:18px}}
+/* Home hero: the three key figures on one row */
+.hero .stats{display:grid;grid-template-columns:repeat(3,minmax(0,max-content));column-gap:56px}
+.hero .stat{padding-right:0;margin-right:0}
+@media (max-width:640px){.hero .stats{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px}.hero .stat__val{font-size:30px}.hero .stat__label{font-size:13px}}
+@media (max-width:360px){.hero .stats{column-gap:12px}.hero .stat__val{font-size:25px}.hero .stat__label{font-size:12px}}
+/* Home hero: larger affiliation line; it breaks only between its parts */
+.hero .sub{font-size:20px;max-width:none}
+.hero .sub span{white-space:nowrap}
+@media (max-width:640px){.hero .sub{font-size:17px}}
