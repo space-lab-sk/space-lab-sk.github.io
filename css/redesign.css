@@ -551,3 +551,6 @@ section.sec--tight,.subnav + section,.mhero + section{padding-top:56px}
 .hero .sub{font-size:20px;max-width:none}
 .hero .sub span{white-space:nowrap}
 @media (max-width:640px){.hero .sub{font-size:17px}}
+/* Footer: the Contact column heading links to the Contact page */
+.footer__col h4 a{display:inline;padding:0;font-size:inherit;color:inherit}
+.footer__col h4 a:hover{color:var(--sky-blue)}
