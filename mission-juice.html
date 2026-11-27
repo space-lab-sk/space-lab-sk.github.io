@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JUICE — SPACE::LAB · Department of Space Physics, IEP SAS</title>
 <meta name="description" content="The Anti-Coincidence Module we built for ESA's JUICE mission — design, verification and first proof in flight.">
+<link rel="canonical" href="https://space.saske.sk/mission-juice.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SPACE::LAB">
+<meta property="og:title" content="JUICE — SPACE::LAB · Department of Space Physics, IEP SAS">
+<meta property="og:description" content="The Anti-Coincidence Module we built for ESA's JUICE mission — design, verification and first proof in flight.">
+<meta property="og:url" content="https://space.saske.sk/mission-juice.html">
+<meta property="og:image" content="https://space.saske.sk/assets/img/juice/juice-01-spacecraft.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/logos/space-lab-light.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +34,7 @@
       <a href="contact.html">Contact</a>
     </nav>
     <div class="nav-right">
-      <div class="lang" aria-label="Language"><button type="button">SK</button><span>|</span><button type="button" class="on" aria-current="true">EN</button></div>
+      <div class="lang" role="group" aria-label="Language"><button type="button">SK</button><span>|</span><button type="button" class="on" aria-current="true">EN</button></div>
       <a class="btn btn--solar" href="https://proxima.globalsingularity.ai/" target="_blank" rel="noopener">Data Portal</a>
     </div>
     <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -70,7 +78,7 @@
             <figure class=""><img src="assets/img/juice/juice-02-balaz.jpg" alt="Ján Baláž seated at a desk with monitors showing Jupiter and a CAD model of the instrument." loading="lazy"><figcaption>Ján Baláž, who designed ACM, in his office in Košice during an interview on the JUICE mission.<span class="cred">Department of Space Physics, IEP SAS</span></figcaption></figure>
             <h2>How it works</h2>
             <p>ACM pairs a silicon solid-state detector, mounted along the axis of the JDC sensor, with a dedicated analogue processing unit that amplifies, shapes and discriminates the detector signal to generate the anti-coincidence flag.</p>
-            <table class="spec"><tbody><tr><th>Detector</th><td>Custom silicon SSD, 300 mm² active area, 300 µm sensitive thickness</td></tr><tr><th>Bias</th><td>130 V</td></tr><tr><th>Manufacturer</th><td>Canberra Belgium Ltd., coaxial interface to the electronics</td></tr><tr><th>Front-end chain</th><td>A250F charge-sensitive amplifier → A275FN shaping amplifier → RHR801K1 fast discriminator</td></tr><tr><th>Threshold</th><td>Commandable from the JDC computer, 54–320 keV</td></tr><tr><th>Deliverables</th><td>Engineering model, flight model, flight spare</td></tr></tbody></table>
+            <table class="spec"><tbody><tr><th scope="row">Detector</th><td>Custom silicon SSD, 300 mm² active area, 300 µm sensitive thickness</td></tr><tr><th scope="row">Bias</th><td>130 V</td></tr><tr><th scope="row">Manufacturer</th><td>Canberra Belgium Ltd., coaxial interface to the electronics</td></tr><tr><th scope="row">Front-end chain</th><td>A250F charge-sensitive amplifier → A275FN shaping amplifier → RHR801K1 fast discriminator</td></tr><tr><th scope="row">Threshold</th><td>Commandable from the JDC computer, 54–320 keV</td></tr><tr><th scope="row">Deliverables</th><td>Engineering model, flight model, flight spare</td></tr></tbody></table>
             <p>Energy loss in silicon produces one electron–hole pair per 3.6 eV, so the charge pulse scales with deposited energy: 90 keV yields about 2.5 × 10⁴ pairs, a pulse of roughly 4 fC. That sits comfortably above the front-end noise floor, which is why a threshold anywhere in the 50–300 keV range can be set robustly while leaving margin for tuning in flight. Setting it is a trade: high enough to reject electronic noise and low-energy secondaries, low enough to catch the penetrating component, and never so aggressive that veto dead-time eats real events.</p>
             <figure class="plate"><img src="assets/img/juice/juice-05-block-diagram.jpg" alt="Block diagram of the Anti-Coincidence Module showing the silicon detector, charge-sensitive preamplifier, shaping amplifier, discriminator, threshold control and power distribution." loading="lazy"><figcaption>The ACM signal chain: energy deposited in the silicon detector becomes a charge pulse, is amplified and shaped, and crosses a commandable threshold to produce the veto flag JDC uses to tag contaminated measurements.<span class="cred">Ing. Ján Baláž, PhD., Department of Space Physics, IEP SAS</span></figcaption></figure>
             <h2>Verification</h2>

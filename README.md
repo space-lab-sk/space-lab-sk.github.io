@@ -8,15 +8,25 @@ no dependencies. To preview, open `index.html` in a browser — it works straigh
 The one generated part is the partners map on the home page; its generator lives in
 `tools/partners-map/` and is only needed when partners change.
 
-## Deploying to GitHub Pages
+## Deploying to space.saske.sk
 
-Copy the contents of this folder to the repository root and push.
+The production site runs on our own web server at `https://space.saske.sk/`. Copy the
+site files to the server's document root (the site must sit at the domain root, because
+`404.html` uses root-relative paths):
 
-**Check for a `CNAME` file** in the repository root before overwriting it. If
-`space.saske.sk` is served from this repository, `CNAME` carries that mapping and
-deleting it takes the custom domain down.
+- all `*.html` pages, `css/`, `js/`, `assets/`, `pdfs/`, `papers/`
+- `robots.txt`, `sitemap.xml`
 
-`.nojekyll` is included so GitHub serves every file as-is.
+Not needed on the server: `.git/`, `tools/`, `README.md`, `.gitignore`, `.nojekyll`.
+
+Server configuration:
+
+- Serve `404.html` for missing pages (Apache: `ErrorDocument 404 /404.html`;
+  nginx: `error_page 404 /404.html;`).
+- Canonical links, social-sharing tags (`og:`), `robots.txt` and `sitemap.xml` all use
+  `https://space.saske.sk/`. Update them if the domain changes.
+- After changing CSS or JS, visitors may see the old file until their cache expires;
+  a hard reload (Cmd/Ctrl + Shift + R) shows the new version immediately.
 
 ## Pages
 
@@ -36,6 +46,7 @@ deleting it takes the custom domain down.
 | `mission-bepicolombo.html` | Mission detail — PICAM electronics-box structure |
 | `project-km3net.html` | Research detail — KM3NeT neutrino telescopes and our simulation work (linked from Neutrino Science) |
 | `theses.html` · `spacetalk.html` · `summer-school.html` · `media.html` | Detail pages linked from For the Public |
+| `404.html` | "Page not found" page served by the web server |
 
 All eleven filenames from the previous version are unchanged, so links already shared
 in papers, ESA reports and emails keep resolving.
@@ -49,7 +60,9 @@ css/redesign.css  additions for the 2026 redesign, loaded second; the rules at t
 js/site.js        nav, mobile menu, scroll-spy, filter chips, hero starfield,
                   partners-map detail card
 js/edit.js        inline content editing for copy review
-assets/           logos, icons, photographs
+assets/           logos, icons, photographs, video; img/og-default.jpg is the
+                  1200 × 630 image for link previews
+pdfs/, papers/    theses and papers, same paths as on the previous site
 tools/            partners-map generator (Node + Python), see its README
 ```
 
@@ -89,12 +102,13 @@ To remove the feature, delete `js/edit.js` and its `<script>` tag from the 17 pa
 
 ## Before launch
 
-- Staff research-focus lines read "Research focus" as a placeholder for all but one person.
-- Eight VEGA grant numbers read "To be confirmed".
+- Ten staff research-focus lines still read "Research focus" as a placeholder.
+- Eight VEGA grant numbers read "2/0xxx/yy".
 - The `200+` publications figure on the home page is unverified.
 - The Košice cathedral photograph on Contact is credited to Košice Region Tourism and
   needs written permission.
-- Slovak translation is not done; the SK/EN switch in the header is decorative.
+- Slovak translation is not done; the SK/EN switch is hidden in `css/redesign.css`
+  (`.nav-right .lang{display:none}`) until it is.
 - The Lomnický štít facility page still lacks stated access terms and two photographs.
 - About has no portrait yet for Samuel Štefánik, Jana Štetiarová, Ján Villim, Lukáš Randuška
   and Lukáš Kostár; their cards show initials.

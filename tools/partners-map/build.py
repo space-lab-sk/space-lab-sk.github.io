@@ -44,7 +44,7 @@ for k,v in PLACES.items():
     cnt=n_partners(k); own=any(i[4] for i in by_place[k])
     desc=f'{v[3] if len(v)>3 else city}, {country}'+ (f' — {cnt} partner'+('s' if cnt!=1 else '') if cnt else '')
     if k=='boston':
-        pins.append(f'<button type="button" class="pin pin--edge" data-place="boston" style="left:0;top:{100*by/H:.2f}%" aria-label="{e(desc)}"><span class="pin__arr" aria-hidden="true">←</span><span class="pin__label">Boston<span class="pin__more">, USA</span></span></button>')
+        pins.append(f'<button type="button" class="pin pin--edge" data-place="boston" style="left:0;top:{100*by/H:.2f}%" aria-label="{e(desc.replace('United States','USA'))}"><span class="pin__arr" aria-hidden="true">←</span><span class="pin__label">Boston<span class="pin__more">, USA</span></span></button>')
         continue
     if k=='yerevan':
         pins.append(f'<button type="button" class="pin pin--edge pin--edge-right" data-place="yerevan" style="right:0;left:auto;top:{100*0.9:.0f}%" aria-label="{e(desc)}"><span class="pin__label">Yerevan<span class="pin__more">, Armenia</span></span><span class="pin__arr" aria-hidden="true">→</span></button>')

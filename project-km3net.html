@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KM3NeT — SPACE::LAB · Department of Space Physics, IEP SAS</title>
 <meta name="description" content="KM3NeT, the neutrino telescopes at the bottom of the Mediterranean Sea: how they work, and the simulation software we develop for them.">
+<link rel="canonical" href="https://space.saske.sk/project-km3net.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SPACE::LAB">
+<meta property="og:title" content="KM3NeT — SPACE::LAB · Department of Space Physics, IEP SAS">
+<meta property="og:description" content="KM3NeT, the neutrino telescopes at the bottom of the Mediterranean Sea: how they work, and the simulation software we develop for them.">
+<meta property="og:url" content="https://space.saske.sk/project-km3net.html">
+<meta property="og:image" content="https://space.saske.sk/assets/img/km3net/km3net-02-event-display.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/logos/space-lab-light.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +34,7 @@
   .video video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
   .callout p + p,.callout figure + p,.callout p + figure{margin-top:14px}
   .callout figure{margin:18px 0 0}
+  .callout .cred{opacity:1}
   .callout figure img{width:100%;height:auto;display:block;border-radius:var(--radius-sm,6px);border:1px solid var(--border)}
   .callout__stat{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:2px 0 12px}
   .callout__num{font-family:var(--font-display);font-weight:900;font-size:clamp(38px,6vw,52px);line-height:1;color:#fff}
@@ -47,7 +56,7 @@
       <a href="contact.html">Contact</a>
     </nav>
     <div class="nav-right">
-      <div class="lang" aria-label="Language"><button type="button">SK</button><span>|</span><button type="button" class="on" aria-current="true">EN</button></div>
+      <div class="lang" role="group" aria-label="Language"><button type="button">SK</button><span>|</span><button type="button" class="on" aria-current="true">EN</button></div>
       <a class="btn btn--solar" href="https://proxima.globalsingularity.ai/" target="_blank" rel="noopener">Data Portal</a>
     </div>
     <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -87,33 +96,33 @@
             <h2>Neutrino telescopes</h2>
             <p>Because neutrinos interact so rarely, a telescope that wants to see the few that come from the cosmos needs an enormous target, about a cubic kilometre in size, that is also transparent, so the faint light from an interaction can be recorded. Nature provides it in three places: the Antarctic ice, deep lakes and the deep sea.</p>
             <table class="spec"><tbody>
-              <tr><th>IceCube</th><td>South Pole. A cubic kilometre of Antarctic ice instrumented with 5160 optical modules on 86 strings at depths of 1450–2450 m. Complete since 2010, and the first to detect high-energy neutrinos from beyond the Solar System.</td></tr>
-              <tr><th>Baikal-GVD</th><td>Lake Baikal, Siberia. Strings of optical modules suspended in the fresh water of the world&rsquo;s deepest lake at around 1 km depth, built cluster by cluster towards cubic-kilometre size.</td></tr>
-              <tr><th>KM3NeT</th><td>Mediterranean Sea. Two deep-sea detectors, ARCA off Sicily and ORCA off southern France, under construction and already taking data.</td></tr>
-              <tr><th>ANTARES</th><td>Off Toulon, France, 2008–2022. The first neutrino telescope in the deep sea, and the predecessor of KM3NeT.</td></tr>
-              <tr><th>Next generation</th><td>IceCube-Gen2 in Antarctica, P-ONE in the Pacific off Canada and TRIDENT in the South China Sea are in preparation.</td></tr>
+              <tr><th scope="row">IceCube</th><td>South Pole. A cubic kilometre of Antarctic ice instrumented with 5160 optical modules on 86 strings at depths of 1450–2450 m. Complete since 2010, and the first to detect high-energy neutrinos from beyond the Solar System.</td></tr>
+              <tr><th scope="row">Baikal-GVD</th><td>Lake Baikal, Siberia. Strings of optical modules suspended in the fresh water of the world&rsquo;s deepest lake at around 1 km depth, built cluster by cluster towards cubic-kilometre size.</td></tr>
+              <tr><th scope="row">KM3NeT</th><td>Mediterranean Sea. Two deep-sea detectors, ARCA off Sicily and ORCA off southern France, under construction and already taking data.</td></tr>
+              <tr><th scope="row">ANTARES</th><td>Off Toulon, France, 2008–2022. The first neutrino telescope in the deep sea, and the predecessor of KM3NeT.</td></tr>
+              <tr><th scope="row">Next generation</th><td>IceCube-Gen2 in Antarctica, P-ONE in the Pacific off Canada and TRIDENT in the South China Sea are in preparation.</td></tr>
             </tbody></table>
             <p>The detectors complement each other. A telescope looks best <em>through</em> the Earth, which filters out everything except neutrinos, so IceCube at the South Pole sees the northern sky most clearly, while KM3NeT and Baikal-GVD in the Northern Hemisphere look at the southern sky, including the centre of our Galaxy. Together they form the Global Neutrino Network.</p>
-            <aside class="callout">
+            <div class="callout">
               <span class="callout__tag">Nobel Prize in Physics 2026</span>
               <p>On 6 October 2026 the Royal Swedish Academy of Sciences awarded the Nobel Prize in Physics to <strong>Francis Halzen</strong> <em>&ldquo;for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin&rdquo;</em>. IceCube showed in 2013 that high-energy neutrinos reach Earth from beyond the Solar System, and has since linked them to the blazar TXS&nbsp;0506+056, the active galaxy NGC&nbsp;1068 and the plane of the Milky Way. The prize marks neutrino astronomy as an established way of observing the Universe. This is exactly the field KM3NeT was built for.</p>
-            </aside>
+            </div>
 
             <h2>The KM3NeT detector</h2>
             <p>KM3NeT (Cubic Kilometre Neutrino Telescope) is a research infrastructure in the Mediterranean Sea, built and operated by the KM3NeT Collaboration: around 360 scientists and engineers from more than 60 institutes in over 20 countries. Slovakia is represented by the Institute of Experimental Physics of the Slovak Academy of Sciences (IEP SAS) in Košice and by Comenius University in Bratislava.</p>
             <table class="spec"><tbody>
-              <tr><th>Sites</th><td>ARCA off Sicily (3450 m deep) and ORCA off Toulon, France (2450 m deep)</td></tr>
-              <tr><th>Detection unit</th><td>A vertical line anchored to the sea floor and held up by a buoy, carrying 18 optical modules</td></tr>
-              <tr><th>Optical module</th><td>A 17-inch pressure-resistant glass sphere housing 31 small 3-inch photomultiplier tubes, which tell the direction of the light as well as its arrival time</td></tr>
-              <tr><th>Status (October 2026)</th><td>ARCA: 62 detection units, 54% of the first building block and about 27% of the full detector. ORCA: 44 detection units, about 38% of the full detector. Construction continues line by line.</td></tr>
+              <tr><th scope="row">Sites</th><td>ARCA off Sicily (3450 m deep) and ORCA off Toulon, France (2450 m deep)</td></tr>
+              <tr><th scope="row">Detection unit</th><td>A vertical line anchored to the sea floor and held up by a buoy, carrying 18 optical modules</td></tr>
+              <tr><th scope="row">Optical module</th><td>A 17-inch pressure-resistant glass sphere housing 31 small 3-inch photomultiplier tubes, which tell the direction of the light as well as its arrival time</td></tr>
+              <tr><th scope="row">Status (October 2026)</th><td>ARCA: 62 detection units, 54% of the first building block and about 27% of the full detector. ORCA: 44 detection units, about 38% of the full detector. Construction continues line by line.</td></tr>
             </tbody></table>
             <p>The detectors take data while construction continues.</p>
-            <aside class="callout callout--uhe">
+            <div class="callout callout--uhe">
               <span class="callout__tag">Record event · KM3-230213A</span>
               <div class="callout__stat"><span class="callout__num">~220&nbsp;PeV</span><span class="callout__unit">the most energetic neutrino ever observed</span></div>
               <p>On 13 February 2023, when ARCA had only 21 detection units in the water, it recorded a muon crossing the entire detector almost horizontally, lighting up more than a third of its sensors. The neutrino that produced it carried an estimated 220&nbsp;PeV (2.2&nbsp;×&nbsp;10<sup>17</sup>&nbsp;eV), about thirty times more than any neutrino seen before and more than ten thousand times the energy of protons in the Large Hadron Collider. The discovery was published in <em>Nature</em> in February 2025 (<em>Nature</em> 638, 376–382). The neutrino may come from the most extreme accelerators in the Universe or be a cosmogenic neutrino, produced when ultra-high-energy cosmic rays collide with the cosmic microwave background.</p>
               <figure><div class="video"><video controls playsinline preload="metadata"><source src="assets/video/km3-230213A-event-display.mp4" type="video/mp4">Your browser cannot play this video. <a href="https://www.youtube.com/watch?v=Pa6uVko8ij8" target="_blank" rel="noopener">Watch it on YouTube</a>.</video></div><figcaption>Event display of KM3-230213A: the record muon crossing the ARCA detector, with each point an optical module.<span class="cred">KM3NeT Collaboration</span></figcaption></figure>
-            </aside>
+            </div>
             <figure class="" style="max-width:670px"><img src="assets/img/km3net/km3net-01-detector.jpg" alt="Illustration of the KM3NeT detector on the sea floor: vertical detection units with spherical optical modules, a light cone from a passing particle, and a close-up of an optical module with its many photomultipliers." loading="lazy"><figcaption>Detection units anchored to the sea floor, each carrying 18 optical modules. Inset: an optical module with 31 photomultiplier tubes.<span class="cred">KM3NeT Collaboration</span></figcaption></figure>
             <p>The light sensors themselves are photomultiplier tubes (PMTs), which can turn a single photon into a measurable electrical signal. When a photon hits the thin photocathode on the inside of the glass window, it knocks out an electron through the photoelectric effect. Inside the tube, this electron is multiplied about a million times, which gives a short electrical pulse.</p>
             <figure class="" style="max-width:600px"><img src="assets/img/km3net/km3net-10-pmt.svg" alt="Diagram of a photomultiplier tube: a photon hits the photocathode and releases one electron, which is multiplied on a chain of dynodes into about a million electrons that reach the anode and produce an electrical pulse." loading="lazy"><figcaption>How a photomultiplier tube works: one photon releases one electron, and the dynode chain multiplies it into a pulse of about a million electrons.</figcaption></figure>
@@ -121,20 +130,20 @@
 
             <h2>How it detects a neutrino</h2>
             <p>A neutrino is never seen directly. Very rarely, one of them interacts with a nucleus in the seawater or the rock below and produces charged particles, and these give it away.</p>
-            <aside class="callout callout--principle">
+            <div class="callout callout--principle">
               <span class="callout__tag">Detection principle</span>
               <p class="callout__big">Faster than light in water</p>
               <p>Nothing travels faster than light in a vacuum, but in water light slows to about 75% of that speed. The charged particles from a neutrino interaction are faster still. Like a supersonic aircraft dragging a shock wave behind it, they emit a faint cone of blue <strong>Cherenkov light</strong> at an angle of about 42° to their path. The deep sea is dark, transparent and shielded from daylight, so the photomultipliers can register single photons, timed to a few billionths of a second.</p>
               <figure><img src="assets/img/km3net/km3net-09-cherenkov.svg" alt="Diagram: a neutrino arrives from below through the Earth and interacts near the detector. The resulting muon crosses the detector and emits a cone of Cherenkov light at about 42 degrees; the optical modules on the vertical lines inside the cone light up." loading="lazy"><figcaption>A muon neutrino arriving from below interacts near the detector. The muon it produces outruns light in water and emits a Cherenkov cone; the optical modules it reaches record the time and position of each photon.</figcaption></figure>
               <p>From the pattern of hits, meaning which modules lit up and when, reconstruction software works out the direction, the energy and the type of the original neutrino.</p>
-            </aside>
+            </div>
             <p>The hardest part is the background. Cosmic rays hitting the top of the atmosphere produce showers of secondary particles, and among them are muons energetic enough to reach the detector even through kilometres of water, as well as atmospheric neutrinos. Downgoing atmospheric muons outnumber neutrino events by about a million to one. This is why the telescope looks <em>down</em>: only neutrinos can cross the whole Earth, so an upgoing track is a strong sign of a neutrino.</p>
 
             <h2>Two detectors: ARCA and ORCA</h2>
             <p>KM3NeT builds two detectors with the same technology. They differ mainly in how far apart the sensors are, which decides the energies each one is best at.</p>
             <table class="spec"><tbody>
-              <tr><th>ARCA</th><td><strong>A</strong>stroparticle <strong>R</strong>esearch with <strong>C</strong>osmics in the <strong>A</strong>byss. Lines about 90 m apart, each about 700 m tall. Each of its two building blocks covers about half a cubic kilometre, together roughly one cubic kilometre. Built for high-energy cosmic neutrinos (TeV to PeV and beyond) and the search for their sources.</td></tr>
-              <tr><th>ORCA</th><td><strong>O</strong>scillation <strong>R</strong>esearch with <strong>C</strong>osmics in the <strong>A</strong>byss. Lines only about 20 m apart and about 200 m tall, a far smaller but densely instrumented volume. Built for atmospheric neutrinos of a few GeV, to study oscillations and determine the neutrino mass ordering.</td></tr>
+              <tr><th scope="row">ARCA</th><td><strong>A</strong>stroparticle <strong>R</strong>esearch with <strong>C</strong>osmics in the <strong>A</strong>byss. Lines about 90 m apart, each about 700 m tall. Each of its two building blocks covers about half a cubic kilometre, together roughly one cubic kilometre. Built for high-energy cosmic neutrinos (TeV to PeV and beyond) and the search for their sources.</td></tr>
+              <tr><th scope="row">ORCA</th><td><strong>O</strong>scillation <strong>R</strong>esearch with <strong>C</strong>osmics in the <strong>A</strong>byss. Lines only about 20 m apart and about 200 m tall, a far smaller but densely instrumented volume. Built for atmospheric neutrinos of a few GeV, to study oscillations and determine the neutrino mass ordering.</td></tr>
             </tbody></table>
             <figure class=""><img src="assets/img/km3net/km3net-11-arca-orca.svg" alt="ARCA and ORCA drawn to the same scale: ARCA is two large cylinders of detection lines, together about one cubic kilometre and 700 m tall; ORCA is a single small cylinder about 200 m tall, smaller than the 330 m Eiffel Tower shown next to it." loading="lazy"><figcaption>ARCA and ORCA in their final configuration, drawn to the same scale. ARCA&rsquo;s two building blocks are spread over about a cubic kilometre; ORCA is compact enough to stand beside the Eiffel Tower.</figcaption></figure>
 

@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BepiColombo — SPACE::LAB · Department of Space Physics, IEP SAS</title>
 <meta name="description" content="The PICAM electronics-box structure we designed, verified and built for the SERENA suite on BepiColombo.">
+<link rel="canonical" href="https://space.saske.sk/mission-bepicolombo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SPACE::LAB">
+<meta property="og:title" content="BepiColombo — SPACE::LAB · Department of Space Physics, IEP SAS">
+<meta property="og:description" content="The PICAM electronics-box structure we designed, verified and built for the SERENA suite on BepiColombo.">
+<meta property="og:url" content="https://space.saske.sk/mission-bepicolombo.html">
+<meta property="og:image" content="https://space.saske.sk/assets/img/bepi/bepi-01-orbiter-mercury.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/logos/space-lab-light.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +34,7 @@
       <a href="contact.html">Contact</a>
     </nav>
     <div class="nav-right">
-      <div class="lang" aria-label="Language"><button type="button">SK</button><span>|</span><button type="button" class="on" aria-current="true">EN</button></div>
+      <div class="lang" role="group" aria-label="Language"><button type="button">SK</button><span>|</span><button type="button" class="on" aria-current="true">EN</button></div>
       <a class="btn btn--solar" href="https://proxima.globalsingularity.ai/" target="_blank" rel="noopener">Data Portal</a>
     </div>
     <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -63,7 +71,7 @@
             <h2>The instrument we work on</h2>
             <p>On MPO that investigation belongs to SERENA — Search for Exospheric Refilling and Emitted Natural Abundances — a suite of four sensors: ELENA for energetic neutral atoms, STROFIO for neutral-particle mass spectrometry, MIPA for ion precipitation, and PICAM, the Planetary Ion CAMera, for three-dimensional ion distributions and mass analysis. PICAM is where our hardware is.</p>
             <p>PICAM is an all-sky charged-particle camera and ion mass spectrometer for the three-dimensional velocity distribution and mass spectrum of positive ions. It masses about 2.45 kg in an envelope of roughly 20 × 24 × 19 cm, and its instantaneous field of view is close to a full hemisphere — 2π steradians — which is how it achieves broad angular coverage without a mechanical scanner.</p>
-            <table class="spec"><tbody><tr><th>Energy range</th><td>Several eV to about 3 keV, up to 32 scan steps</td></tr><tr><th>Mass range</th><td>Up to about 132 amu, corresponding to xenon</td></tr><tr><th>Mass resolving power</th><td>Better than about 50 — enough to separate sodium from magnesium ions in suitable modes</td></tr><tr><th>Angular sampling</th><td>Up to 60 angular pixels</td></tr><tr><th>Detector</th><td>Microchannel plate, position-sensitive</td></tr><tr><th>Mass · envelope</th><td>2.45 kg · about 20 × 24 × 19 cm</td></tr></tbody></table>
+            <table class="spec"><tbody><tr><th scope="row">Energy range</th><td>Several eV to about 3 keV, up to 32 scan steps</td></tr><tr><th scope="row">Mass range</th><td>Up to about 132 amu, corresponding to xenon</td></tr><tr><th scope="row">Mass resolving power</th><td>Better than about 50 — enough to separate sodium from magnesium ions in suitable modes</td></tr><tr><th scope="row">Angular sampling</th><td>Up to 60 angular pixels</td></tr><tr><th scope="row">Detector</th><td>Microchannel plate, position-sensitive</td></tr><tr><th scope="row">Mass · envelope</th><td>2.45 kg · about 20 × 24 × 19 cm</td></tr></tbody></table>
             <p>Ions enter through an annular aperture. Electrostatic mirrors and shaped electrodes steer particles arriving from different directions through the optical system, an electrostatic analyser selects them by energy per charge, and a gated time-of-flight section modulates the beam before it reaches the microchannel-plate detector. The detector position preserves the arrival direction; the flight time between gate and detector signal gives the mass. PICAM therefore records not just that an ion arrived, but where from, how energetic it was, and — within its resolution — which species it most likely was.</p>
             <p>All these measurements depend on geometry: the ion optics are accurate only if the electrodes, analyser and detector stay precisely aligned.</p>
             <figure class="plate"><a href="assets/img/bepi/bepi-04-ion-optics.jpg" target="_blank" rel="noopener"><img src="assets/img/bepi/bepi-04-ion-optics.jpg" alt="Annotated cross-section drawing of the PICAM ion-optical system showing entrance mirrors, gate, second mirror, electrostatic analyser and microchannel-plate detector, with red ion trajectories." loading="lazy"></a><figcaption>Inside PICAM: ions enter through the annular aperture, are steered by electrostatic mirrors, selected by energy per charge in the analyser, gated for time of flight, and land on a position-sensitive microchannel-plate detector. The red paths are representative ion trajectories.<span class="cred">Orsini et al. (2021), Space Science Reviews 217, 11 / IEP SAS</span></figcaption></figure>

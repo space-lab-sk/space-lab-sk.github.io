@@ -108,8 +108,8 @@ a.card:hover,.card--link:hover{border-color:var(--sky-blue);transform:translateY
 
 /* ---------- FACT STRIP ---------- */
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--border);padding-top:22px;margin-top:30px}
-.facts k{display:block;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-bottom:5px}
-.facts v{font-family:var(--font-mono);font-size:14px;color:#fff;line-height:1.5}
+.facts .k{display:block;font-family:var(--font-mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-muted);margin-bottom:5px}
+.facts .v{font-family:var(--font-mono);font-size:14px;color:#fff;line-height:1.5}
 
 /* ---------- FILTER CHIPS ---------- */
 .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:28px 0 8px}
@@ -554,3 +554,7 @@ section.sec--tight,.subnav + section,.mhero + section{padding-top:56px}
 /* Footer: the Contact column heading links to the Contact page */
 .footer__col h4 a{display:inline;padding:0;font-size:inherit;color:inherit}
 .footer__col h4 a:hover{color:var(--sky-blue)}
+/* Contact map: the caption is the link (an iframe cannot sit inside a link) */
+.map .cap:hover{color:var(--sky-blue)}
+/* Language switch hidden until the Slovak version exists */
+.nav-right .lang{display:none}
